@@ -15,7 +15,11 @@
       "url": "https://u.expo.dev/c432f97e-3e38-40b0-898d-8d6fe2ef770b"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.devahmed.qaswitchertest",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -24,7 +28,8 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.devahmed.qaswitchertest"
     },
     "web": {
       "favicon": "./assets/favicon.png"
