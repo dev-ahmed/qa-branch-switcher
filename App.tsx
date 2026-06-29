@@ -23,7 +23,7 @@ export default function App() {
       </Text>
 
       <View style={styles.banner}>
-        <Text style={styles.bannerText}>👋 dev branch — v3 dev</Text>
+        <Text style={styles.bannerText}>👋 staging branch — v3 dev</Text>
       </View>
 
       <View style={styles.infoBox}>
