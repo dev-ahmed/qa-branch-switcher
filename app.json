@@ -6,6 +6,14 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "enabled": true,
+      "disableAntiBrickingMeasures": true,
+      "url": "https://u.expo.dev/c432f97e-3e38-40b0-898d-8d6fe2ef770b"
+    },
     "ios": {
       "supportsTablet": true
     },
@@ -20,6 +28,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "c432f97e-3e38-40b0-898d-8d6fe2ef770b"
+      }
+    },
+    "owner": "dev-ahmed"
   }
 }
